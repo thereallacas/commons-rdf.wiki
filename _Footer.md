@@ -1,1 +1,1 @@
-🅱️ravis CI 
+Integrációsésellenőrzésitechnikákházifeladatprojektcsoport2017tavasz
