@@ -1,0 +1,1 @@
+A sonarqube használata problémákba ütközött, de szerencsére Norberts11 megoldotta a problémát 
