@@ -1,0 +1,3 @@
+A continous integration eszközéül a jól bevált Travis CI-t választottuk. A travis.yml fájl adott volt, és az eszköz remekül teljesített minden téren: ellenőrizte az új ágon felpusholt változtatásokat és a pull requesteket is. Nagyon szépen integrálódott a github felületébe, a pull requestnél megjelent mint elvégzendő teszt. 
+Ezen a linken minden build nyomon követhető:
+[Repository Travis oldala](https://travis-ci.org/thereallacas/commons-rdf)
