@@ -1,2 +1,1 @@
-Üdvözlünk az IET házi feladat kezdőoldalán :1st_place_medal: 
-😁😁😁
+A projekt célja a BME-VIK mérnök informatikus képzés VIMIAC04 tárgykódú, Integrációs és ellenőrzési technikák tárgyának ellenőrzési technikákra vonatkozó házi feladatának megoldása. Minden feladathoz egy külön oldal tartozik, mely röviden ismerteti az adott feladat megoldásának menetét, tapasztalatait.
