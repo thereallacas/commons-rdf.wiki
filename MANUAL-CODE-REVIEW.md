@@ -1,2 +1,3 @@
-A manualis kodatvizsgalas oldala
-Tovabbi reszletekert lasd az issuet kell amit megnyitottam ezzel kapcsolatban. 
+A manuális vizsgálás célja rosszul (nem szemantikailag helytelenül, de nem célszerű módon) elvégzett implementációs részletek keresése, illetve figyelmetlenségek miatt vagy lustaságból elkövetett apró hibák javítása.
+A keresés folyamatát és eredményét a következő issue alatt lehet nyomon követni:
+https://github.com/thereallacas/commons-rdf/issues/7
