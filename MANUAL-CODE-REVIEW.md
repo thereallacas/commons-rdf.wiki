@@ -1,2 +1,2 @@
 A manualis kodatvizsgalas oldala
-Tovabbi reszletekert az issuet kell megnezni amit megnyitottam ezzel kapcsolatban
+Tovabbi reszletekert lasd az issuet kell amit megnyitottam ezzel kapcsolatban. 
