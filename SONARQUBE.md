@@ -4,4 +4,4 @@ Ezután az analizátor futtatása sikeres volt, felfedett 44 hibát és 192 code
 Az így felfedett hibák javítása, és a feladat pontos munkamenete a következő issue alatt követhető: https://github.com/thereallacas/commons-rdf/issues/2
 
 Mindezek a 44 hibát és 192 code smellt 11 hibára és 142 smellre redukálták. A SonarQube értékrendje szerinti critical vagy blocking prioritású bug nem maradt a projektben. A végeredmény statisztikája a következő ábrán látható:
-http://imgur.com/NWvEBwA
+http://i.imgur.com/NWvEBwA.png
