@@ -26,3 +26,14 @@ Az algoritmus a veszélyesebb hotspotokat két kategoriába sorolja:
 
 **Tesztelőnek**: A hotspotok megmutatják a tesztelőnek a kódnak azon részeit, amin sok fejlesztői tevékenység van, de nem túl stabilak.
 
+## Complexity Trends
+
+Miután azonosítottuk a hotpsotokat a kódban, hasznos információ lehet, hogy az egyes hotspotok hogyan fejlődnek. A Complexity Trends grafikon megmutatja, hogyan változik a hotspot komplexitása a commitok függvényében. A grafikon alapján könnyen megállapíthatjuk, hogy eredményes volt-e egy refaktorálás, illetve ha romlik a kódminőség, akkor az milyen gyorsan fog például sárga hotspotból pirosba váltani.
+
+## Kiértékelés
+
+Minden egyes historikus commitra kiszámítódik a komplexitása, ezt mutatják a grafikonok.
+
+## Példa
+[Itt](https://codescene.io/projects/1172/jobs/2423/results/code/hotspots/complexity-trend?name=commons-rdf/api/src/test/java/org/apache/commons/rdf/api/AbstractGraphTest.java) elérhető a projekt legnagyobb hotspotjának a grafikonja. Látjuk, hogy sokkal gyorsabban nő a kód komplexitása, mint a kód hossza. A következő grafikonról azt is leolvashatjuk, hogy a komplexitás és a kódhossz aránya 3.5, szinte a projekt kezdete óta. Mivel piros hotspotról van szó(tehát gyakran fejlesztik), megalapozottan állíthatjuk, hogy nagyon hamar karbantarthatatlanná fog válni a fájl.
+
