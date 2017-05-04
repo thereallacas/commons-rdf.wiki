@@ -30,10 +30,23 @@ Az algoritmus a veszélyesebb hotspotokat két kategoriába sorolja:
 
 Miután azonosítottuk a hotpsotokat a kódban, hasznos információ lehet, hogy az egyes hotspotok hogyan fejlődnek. A Complexity Trends grafikon megmutatja, hogyan változik a hotspot komplexitása a commitok függvényében. A grafikon alapján könnyen megállapíthatjuk, hogy eredményes volt-e egy refaktorálás, illetve ha romlik a kódminőség, akkor az milyen gyorsan fog például sárga hotspotból pirosba váltani.
 
-## Kiértékelés
+### Kiértékelés
 
 Minden egyes historikus commitra kiszámítódik a komplexitása, ezt mutatják a grafikonok.
 
-## Példa
+### Példa
 [Itt](https://codescene.io/projects/1172/jobs/2423/results/code/hotspots/complexity-trend?name=commons-rdf/api/src/test/java/org/apache/commons/rdf/api/AbstractGraphTest.java) elérhető a projekt legnagyobb hotspotjának a grafikonja. Látjuk, hogy sokkal gyorsabban nő a kód komplexitása, mint a kód hossza. A következő grafikonról azt is leolvashatjuk, hogy a komplexitás és a kódhossz aránya 3.5, szinte a projekt kezdete óta. Mivel piros hotspotról van szó(tehát gyakran fejlesztik), megalapozottan állíthatjuk, hogy nagyon hamar karbantarthatatlanná fog válni a fájl.
 
+## Knowledge Distribution
+
+A csapaton belüli tudáseloszlásról is kaphatunk hasznos adatot. Az eszköz megállapítja, hogy melyik fájlhoz ki ért a leginkább a csapaton belül. Ezt két dolog miatt is nehéz megállapítani:
+* A legutolsó pillanatkép a kódról nem elégséges, hiszen lehet, hogy csak változó átnevezés vagy egyéb automatizált műveletet hajtott végre az utolsó comitter
+* Amikor teljesen újraírunk egy valaki más által szerkesztett fájlt, az algoritmusnak hiba lenne teljesen elvenni a nyilvántartott tudást az előző fejlesztőtől, hiszen a probléma domain-nel neki is rengeteg tapasztalata maradt
+
+### Felhasználhatóság
+
+Ezek az információk nagyon hasznosak lehetnek, ha egy kolléga távozik a csapatból, mert kiindulópontot ad a csapatnak, hogy a kód melyik részével érdemes kezdeni a knowledge-transfert.
+
+
+### Példa
+A commons-rdf projekt [tudás eloszlásán](https://codescene.io/projects/1172/jobs/2423/results/social/knowledge/by-author) jól látszik, hogy Stian Soiland-Reyes távozása esetén rengeteg tudást kellene átadnia az utódjának és a csapatnak. Természetesen ez azért lehet így mert open-source projektről van szó, ipari projekten az ilyen szintű unikális tudást javallott elkerülni.
