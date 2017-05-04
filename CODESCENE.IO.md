@@ -43,7 +43,7 @@ A csapaton belüli tudáseloszlásról is kaphatunk hasznos adatot. Az eszköz m
 * A legutolsó pillanatkép a kódról nem elégséges, hiszen lehet, hogy csak változó átnevezés vagy egyéb automatizált műveletet hajtott végre az utolsó comitter
 * Amikor teljesen újraírunk egy valaki más által szerkesztett fájlt, az algoritmusnak hiba lenne teljesen elvenni a nyilvántartott tudást az előző fejlesztőtől, hiszen a probléma domain-nel neki is rengeteg tapasztalata maradt
 
-### Felhasználhatóság
+### Felhasználás
 
 Ezek az információk nagyon hasznosak lehetnek, ha egy kolléga távozik a csapatból, mert kiindulópontot ad a csapatnak, hogy a kód melyik részével érdemes kezdeni a knowledge-transfert.
 
